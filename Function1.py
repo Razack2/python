@@ -28,6 +28,7 @@ def sum(a, b):
 total = sum(10, 20)
 print(total)
 
+
 #function with default parameters
 def greet_d(Fname, message= "Hello"):
     return f"{message} {Fname}"

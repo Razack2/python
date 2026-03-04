@@ -4,6 +4,7 @@ from math import trunc
 from math import floor
 from math import ceil
 
+
 float(0.1)
 float('1.25')
 format(0.1, '.20f')
@@ -54,6 +55,7 @@ print(int(12.5))
 print(int(12.7))
 
 #floor(x) returns the largest less than or equal to x
+
 print(floor(12.2))
 print(floor(12.5))
 print(floor(12.9))

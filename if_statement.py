@@ -1,3 +1,5 @@
+#if statements
+
 age = input("Enter age:")
 if int(age) >= 18:
     print("You're elligible to vote")
